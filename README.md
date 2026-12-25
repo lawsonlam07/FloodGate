@@ -4,7 +4,6 @@ A live situation board for emergencies. It only treats something as true once an
 shows everything else for what it is. Built at Junction 2026 in Helsinki for the Context.dev challenge, "The Web Is
 Your Real-Time Database".
 
-**[Try the demo](https://flood-gate.duckdns.org/demo)** · [Live board](https://flood-gate.duckdns.org) ·
 [2-minute video](https://www.youtube.com/watch?v=mokqWd_mY-M)
 
 ![The FloodGate board: real official warnings and demo emergencies on one map](docs/img/board.webp)
